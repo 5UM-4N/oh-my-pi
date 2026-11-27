@@ -107,7 +107,10 @@ describe("ModelRegistry lazy bundled composition", () => {
 			JSON.stringify({
 				providers: {
 					[provider]: config,
-					[competitor]: { ...config, models: [{ id: reason === "literal-id" ? pattern : "other", name: "Other" }] },
+					[competitor]: {
+						...config,
+						models: [{ id: reason === "literal-id" ? pattern : "other", name: "Other" }],
+					},
 				},
 			}),
 		);
